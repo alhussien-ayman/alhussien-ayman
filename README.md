@@ -2,11 +2,14 @@
 
 I'm a senior Systems & Biomedical Engineering student at Cairo University. I train deep learning models on medical images and build LLM agents. I'm open to AI engineering roles.
 
+<p>
 <a href="https://www.linkedin.com/in/alhussien-ayman-488336249"><img src="assets/icons/linkedin.svg" height="44" alt="LinkedIn"></a>
 <a href="mailto:alhussienaymanhanafy@gmail.com"><img src="assets/icons/email.svg" height="44" alt="Email"></a>
+</p>
 
 ### Tech stack
 
+<p>
 <img src="assets/icons/python.svg" height="44" alt="Python">
 <img src="assets/icons/pytorch.svg" height="44" alt="PyTorch">
 <img src="assets/icons/huggingface.svg" height="44" alt="Hugging Face">
@@ -19,3 +22,4 @@ I'm a senior Systems & Biomedical Engineering student at Cairo University. I tra
 <img src="assets/icons/postgresql.svg" height="44" alt="PostgreSQL">
 <img src="assets/icons/docker.svg" height="44" alt="Docker">
 <img src="assets/icons/nextjs.svg" height="44" alt="Next.js">
+</p>
