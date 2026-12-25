@@ -1,46 +1,21 @@
-<div align="center">
+<img src="assets/banner.svg" width="100%" alt="Alhussien Ayman. AI engineer, senior Systems &amp; Biomedical Engineering student.">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&width=420&lines=Hello%2C+I'm+Alhussien+Ayman;Aspiring+Software+Engineer;AI+%7C+Data+Science+%7C+Development)](https://git.io/typing-svg)
+I'm a senior Systems & Biomedical Engineering student at Cairo University. I train deep learning models on medical images and build LLM agents. I'm open to AI engineering roles.
 
-<img src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="250"/>
+<a href="https://www.linkedin.com/in/alhussien-ayman-488336249"><img src="assets/icons/linkedin.svg" height="44" alt="LinkedIn"></a>
+<a href="mailto:alhussienaymanhanafy@gmail.com"><img src="assets/icons/email.svg" height="44" alt="Email"></a>
 
-</div>
+### Tech stack
 
-
-
-## About Me
-
-Junior **Systems & Biomedical Engineering** student interested in **AI, Data Science, and software development**.
-I enjoy building efficient applications and exploring new technologies.
-
-
-## Technologies & Tools
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=cpp,py,pytorch,tensorflow,js,html,css,react,git,docker,postman&perline=11" />
-
-</div>
-
-## Contact
-
-<div align="center">
-
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alhussien.mohamed04@eng-st.cu.edu.eg)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alhussien-ayman-488336249)
-
-</div>
-
-## GitHub Stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=alhussien-ayman&theme=tokyonight" />
-&nbsp;&nbsp;
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alhussien-ayman&layout=compact&theme=tokyonight" />
-
-
-
-
-
-
+<img src="assets/icons/python.svg" height="44" alt="Python">
+<img src="assets/icons/pytorch.svg" height="44" alt="PyTorch">
+<img src="assets/icons/huggingface.svg" height="44" alt="Hugging Face">
+<img src="assets/icons/langchain.svg" height="44" alt="LangChain">
+<img src="assets/icons/langgraph.svg" height="44" alt="LangGraph">
+<img src="assets/icons/mcp.svg" height="44" alt="MCP">
+<img src="assets/icons/mlflow.svg" height="44" alt="MLflow">
+<img src="assets/icons/opencv.svg" height="44" alt="OpenCV">
+<img src="assets/icons/fastapi.svg" height="44" alt="FastAPI">
+<img src="assets/icons/postgresql.svg" height="44" alt="PostgreSQL">
+<img src="assets/icons/docker.svg" height="44" alt="Docker">
+<img src="assets/icons/nextjs.svg" height="44" alt="Next.js">
