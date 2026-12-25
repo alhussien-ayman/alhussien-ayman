@@ -1,6 +1,6 @@
 <img src="assets/banner.svg" width="100%" alt="Alhussien Ayman. AI engineer, senior Systems &amp; Biomedical Engineering student.">
 
-I'm a senior Systems & Biomedical Engineering student at Cairo University. I train deep learning models on medical images and build LLM agents. I'm open to AI engineering roles.
+I'm a senior Systems & Biomedical Engineering student at Cairo University, focused on AI for healthcare, medical imaging and LLM agents.
 
 <p>
 <a href="https://www.linkedin.com/in/alhussien-ayman-488336249"><img src="assets/icons/linkedin.svg" height="44" alt="LinkedIn"></a>
